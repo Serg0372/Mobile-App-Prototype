@@ -1,5 +1,6 @@
 .hero-section {
     position: relative;
+    overflow: hidden;
     background-color: var(--clr-bg-dark-main);
 }
 
@@ -43,6 +44,8 @@
 }
 
 .hero-img-box {
+    pointer-events: none;
+
     position: absolute;
     right: 0;
     bottom: 20px;
@@ -54,13 +57,13 @@
 }
 
 .hero-img {
+    display: block;
     width: 100%;
     height: 100%;
+    object-fit: cover;
 }
 
-
 @media screen and (min-width: 768px) {
-
     .hero-container {
         padding-top: 142px;
         padding-bottom: 142px;
@@ -72,7 +75,6 @@
     }
 
     .hero-img-box {
-        position: absolute;
         right: 25%;
         bottom: 0;
 
@@ -81,11 +83,11 @@
 
         opacity: 1;
     }
-
 }
 
 @media screen and (min-width: 1280px) {
     .hero-section {
+        overflow: visible;
         margin-bottom: 50px;
     }
 
@@ -95,10 +97,8 @@
     }
 
     .hero-img-box {
-        position: absolute;
         right: 0;
         bottom: -70px;
-
         width: 888px;
         height: 677px;
     }
