@@ -5,6 +5,7 @@ cat << 'EOF' > README.md
 
 - **Live Demo:** https://serg0372.github.io/Mobile-App-Prototype/
 - **Repository:** https://github.com/Serg0372/Mobile-App-Prototype
+- **Figma:** [Макет сайту Mobile-App-Prototype]([https://www.figma.com/design/EGWkz3R5VNH5CSQDSArWMo/x-%E2%9C%85-WatchCharm--Copy-?node-id=0-1&p=f&t=kzSg3zdW39Li7zvL-0](https://www.figma.com/design/k0KGs1KxY0ehBWU3I1kPaj/x-%E2%9C%85-Done--Mobile-App-Prototype--Copy-?t=xuJ8rbAZPRo1spGf-0))
 
 ## 📊 Результати аудиту (PageSpeed Insights)
 
